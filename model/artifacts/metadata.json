@@ -1,0 +1,18 @@
+{
+  "feature_columns": [
+    "attendance",
+    "grades",
+    "assignment_submission_rate",
+    "engagement",
+    "socio_econ"
+  ],
+  "target_column": "dropout_risk",
+  "classes": [
+    "HIGH",
+    "LOW",
+    "MEDIUM"
+  ],
+  "val_loss": 0.7064010500907898,
+  "val_accuracy": 0.675000011920929,
+  "epochs": 30
+}
